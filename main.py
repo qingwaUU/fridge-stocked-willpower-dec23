@@ -1,18 +1,18 @@
-"""Camera Footage, Shirtless.
+"""Worth It, Still Crunching.
 
-Angle: att1's abstract willpower joke ranked 1405/1763, so att2
-drops concepts entirely. The smart fridge, caught with empty
-shelves at 2 a.m., does not apologise — it produces evidence.
-Its camera saw the cheesecake disappear, and the culprit is
-standing right there in the fridge light. The excuse is a
-counter-accusation, and the last word is the embarrassing detail
-that makes the owner close the door and leave. Every word earns
-its place: the named snack, the smart feature, the reveal.
+Angle: attempt 2's camera-footage counter-accusation ranked
+69/2417, so attempt 3 stays in the receipts family but changes
+the evidence. This fridge does not need footage: it texted the
+owner a removal alert, and the owner confessed by reply. The
+excuse is airtight because the culprit wrote it himself, and
+the last two words catch him mid-bite, still standing in the
+fridge light. Named food, timestamp, quoted confession, crunch:
+seventy-four characters, eleven words, nothing left to deny.
 """
 
 import os
 
-ENTRY = "The cheesecake's gone? Check my camera footage. You're in it — shirtless."
+ENTRY = 'I texted "pickles removed, 2:09." You replied "worth it," still crunching.'
 
 
 def main() -> None:
